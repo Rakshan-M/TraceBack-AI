@@ -1,3 +1,22 @@
+# TRACEBACK AI — Bengaluru Civic Intelligence Grid
+
+**TRACEBACK AI** (`bengaluru`) is a dual-theme (Light / Dark) civic issue reporting, Red-Zone clustering, and municipal dispatch platform for Bengaluru wards, powered by **Agnes AI** (`gpt-5-nano`).
+
+## Key Features
+- **Smart Issue Reporting & Deduplication:** Citizens submit issues with photo proof, GPS/map pins, and ward/category selection; overlapping reports around a hotspot merge into **Red Zones** with `+1` signal boosting.
+- **Category-Aware Map & Gov Portal:** Interactive Leaflet map of Bengaluru with category icons (`Road & Pothole`, `Garbage & Blackspots`, `Water & BWSSB`, `Streetlight & BESCOM`, `Stormwater Drain`, `Traffic & Signal`) and a role-gated **Gov Portal** for dispatchers to update completion progress, assigned field associates, and ETAs.
+- **Citizen Hub & Karma Points:** Track filed vs. solved tickets, earn `+25` Karma points per report, and preview upcoming gift redemptions under **Redeem**.
+- **Agnes AI Chat & Namma Bot Mascot:** Interactive chat drawer powered by `/api/chat` (`gpt-5-nano`) alongside the Namma Bot voice mascot.
+- **Hidden 5-Click Developer Mode:** Clicking the **TRACEBACK AI** logo 5 times toggles a smooth dim + **DEVELOPER MODE ACTIVE** banner and glides the Turbopack inspector drawer diagonally to the bottom-left.
+
+## Environment Variables
+Create a `.env.local` file in the project root:
+
+```env
+OPENAI_API_KEY=your_openai_api_key_here
+AGNES_API_KEY=your_agnes_ai_key_here
+AGNES_BASE_URL=your_agnes_base_url_here
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
