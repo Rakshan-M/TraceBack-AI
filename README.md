@@ -13,9 +13,6 @@
 Create a `.env.local` file in the project root:
 
 ```env
-OPENAI_API_KEY=your_openai_api_key_here
-AGNES_API_KEY=your_agnes_ai_key_here
-AGNES_BASE_URL=your_agnes_base_url_here
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
