@@ -357,7 +357,7 @@ function HexNeuralLogo({
                 color: isDark ? theme.accentHexDark : theme.accentHexLight,
               }}
             >
-              AI
+              AI 2.0
             </span>
           </span>
           <span
@@ -379,10 +379,10 @@ function HexNeuralLogo({
 }
 
 export default function TracebackApp() {
-  const [isDark, setIsDark] = useState(true);
+  const [isDark, setIsDark] = useState(false);
   const [paletteKey, setPaletteKey] = useState<PaletteKey>("cobalt");
   const [paletteOpen, setPaletteOpen] = useState(false);
-  const [navStyle, setNavStyle] = useState<"topbar" | "sidebar">("topbar");
+  const [navStyle, setNavStyle] = useState<"topbar" | "sidebar">("sidebar");
   const [activeTab, setActiveTab] = useState<TabKey>("home");
   const [notifOpen, setNotifOpen] = useState(false);
   const [notifBadgeCleared, setNotifBadgeCleared] = useState(false);
@@ -3052,7 +3052,7 @@ export default function TracebackApp() {
               <div className="flex items-center justify-between">
                 <h2 className="text-lg font-extrabold">
                   {authMode === "login"
-                    ? "Sign In to TRACEBACK AI"
+                    ? "Sign In to TRACEBACK AI 2.0"
                     : "Create Citizen Account"}
                 </h2>
                 <button
